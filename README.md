@@ -1,4 +1,4 @@
-# Supplementary code for "Just a Simple Transformation is Enough for Data Protection in Vertical Federated Learning"
+# Supplementary code for "Just a Simple Transformation is Enough for Data Protection in Split Learning"
 
 ## How to install
 
